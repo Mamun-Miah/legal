@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TypeScript বাংলা — অফলাইন শিক্ষামূলক বই</title>
+  <meta name="description" content="বাংলায় TypeScript শিখুন: ৪০টি পাঠ, কোড উদাহরণ, অনুশীলন, কুইজ ও প্রজেক্ট।" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #FAFBF8;
+      --surface: #EFF3EE;
+      --ink: #17231C;
+      --muted: #49594F;
+      --accent: #3A6B4C;
+      --border: rgba(23, 35, 28, 0.14);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #131D17;
+        --surface: #1B2921;
+        --ink: #EDF2EE;
+        --muted: #A9B8AE;
+        --accent: #73B288;
+        --border: rgba(237, 242, 238, 0.15);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Noto Sans Bengali", sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.75;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+    h1 { font-size: 2.25rem; margin: 0 0 12px; }
+    h1 span { color: var(--accent); }
+    p { color: var(--muted); font-size: 1.05rem; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 32px;
+    }
+    .card {
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .card h2 {
+      margin: 0 0 6px;
+      font-size: 1.15rem;
+      color: var(--accent);
+    }
+    .card p { margin: 0; font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>TypeScript <span>বাংলা</span></h1>
+    <p>বাংলায় TypeScript শেখার স্বতন্ত্র অফলাইন শিক্ষামূলক বই — ৮টি পর্বে ৪০টি পাঠ, সহজ উদাহরণ, হাতে-কলমে অনুশীলন, কুইজ ও ৩টি পূর্ণাঙ্গ প্রজেক্ট।</p>
+    <div class="cards">
+      <a class="card" href="./privacy.html">
+        <h2>গোপনীয়তা নীতি / Privacy Policy</h2>
+        <p>ডিভাইসে সংরক্ষিত পড়ার অগ্রগতি, ক্লিপবোর্ড, বাইরের লিংক এবং ডেটা মুছে ফেলার নিয়ম দেখুন।</p>
+      </a>
+      <a class="card" href="./terms.html">
+        <h2>ব্যবহারের শর্ত / Terms of Use</h2>
+        <p>স্বতন্ত্র শিক্ষামূলক বই হিসেবে অ্যাপের ব্যবহার, উদাহরণ কোডের সীমাবদ্ধতা ও ওপেন সোর্স লাইসেন্স দেখুন।</p>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
